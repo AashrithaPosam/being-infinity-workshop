@@ -4,7 +4,7 @@ const port=process.env.PORT || 3000;
 
 app.use(express.static("frontend"));
 
-console.log("This is the server");
+
 
 
 app.listen(port, function(){
