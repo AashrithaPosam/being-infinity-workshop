@@ -19,3 +19,21 @@
     padding: 10px;
     margin-bottom: 10px;
 }
+
+#navbar
+{
+    border-style: solid;
+    text-align: center;
+    background-color: rgb(187, 145, 193);
+    margin-bottom: 2%;
+    padding: 10px;
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+
+}
+body{
+    margin: 0;
+}
